@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Yvek Silver Jewellery</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#f8f5f2;
+}
+
+.header{
+background:black;
+color:white;
+padding:18px;
+text-align:center;
+font-size:22px;
+letter-spacing:2px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:white;
+border-radius:18px;
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+padding:12px;
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+border-radius:14px;
+}
+
+.name{
+margin:10px 0 5px;
+font-size:15px;
+}
+
+.price{
+color:#b48a5a;
+font-weight:bold;
+margin-bottom:10px;
+}
+
+button{
+background:black;
+color:white;
+border:none;
+padding:10px;
+border-radius:10px;
+width:100%;
+cursor:pointer;
+}
+
+button:hover{
+background:#333;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">YVEK JEWELLERS</div>
+
+<div class="products">
+
+<div class="card">
+<img src="https://i.imgur.com/Z6X5D0F.jpg">
+<div class="name">Heart Silver Ring</div>
+<div class="price">₹499</div>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://i.imgur.com/BW5Q9xM.jpg">
+<div class="name">Moon Pendant</div>
+<div class="price">₹799</div>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://i.imgur.com/w1bX7XJ.jpg">
+<div class="name">Butterfly Bracelet</div>
+<div class="price">₹649</div>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://i.imgur.com/5d3XH8G.jpg">
+<div class="name">Silver Anklet</div>
+<div class="price">₹899</div>
+<button>Buy Now</button>
+</div>
+
+</div>
+
+</body>
+</html>
